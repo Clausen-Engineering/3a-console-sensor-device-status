@@ -1,31 +1,47 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-11-30 05:53:28",
+  "last_updated": "2026-11-30 18:12:03",
   "sections": [
     {
       "id": "sensor-hub",
       "label": "Sensor Hub",
       "description": "ESP32 sensor-hub fleet based on glaecier-sensorhub-data-collector.",
       "repo_name": "glaecier-sensorhub-data-collector",
-      "latest_version": "v3.28.5",
-      "latest_version_label": "v3.28.5",
-      "last_commit_date": "2026-11-26 15:12:39",
-      "last_updated": "2026-11-30 05:53:28",
+      "latest_version": "v3.28.7",
+      "latest_version_label": "v3.28.7",
+      "last_commit_date": "2026-11-30 11:46:25",
+      "last_updated": "2026-11-30 18:12:03",
       "tracks": [
         {
           "id": "sensor-hub",
           "label": "Sensor Hub",
           "repo_name": "glaecier-sensorhub-data-collector",
-          "latest_version": "v3.28.5",
-          "last_commit_date": "2026-11-26 15:12:39",
+          "latest_version": "v3.28.7",
+          "last_commit_date": "2026-11-30 11:46:25",
           "version_changes": [
+            {
+              "version": "v3.28.7",
+              "date": "2026-11-30",
+              "components": [
+                "core"
+              ],
+              "description": "Bump FIRMWARE_VERSION to 3.28.7"
+            },
+            {
+              "version": "v3.28.6",
+              "date": "2026-11-30",
+              "components": [
+                "digital"
+              ],
+              "description": "Resolve digital state and switch enabled on physical screens; add full-width chlorine alarm cards; record chlorine device identity and pool-weight profile renames."
+            },
             {
               "version": "v3.28.5",
               "date": "2026-11-26",
               "components": [
                 "core"
               ],
-              "description": "Bump FIRMWARE_VERSION to 3.28.5"
+              "description": "Apply sensor setup on the test hub without a restart and start the test countdown when the first fresh measurement is recorded."
             },
             {
               "version": "v3.28.4",
@@ -1045,12 +1061,34 @@
       ],
       "version_changes": [
         {
+          "version": "v3.28.7",
+          "date": "2026-11-30",
+          "components": [
+            "core"
+          ],
+          "description": "Bump FIRMWARE_VERSION to 3.28.7",
+          "track": "sensor-hub",
+          "track_label": "Sensor Hub",
+          "repo_name": "glaecier-sensorhub-data-collector"
+        },
+        {
+          "version": "v3.28.6",
+          "date": "2026-11-30",
+          "components": [
+            "digital"
+          ],
+          "description": "Resolve digital state and switch enabled on physical screens; add full-width chlorine alarm cards; record chlorine device identity and pool-weight profile renames.",
+          "track": "sensor-hub",
+          "track_label": "Sensor Hub",
+          "repo_name": "glaecier-sensorhub-data-collector"
+        },
+        {
           "version": "v3.28.5",
           "date": "2026-11-26",
           "components": [
             "core"
           ],
-          "description": "Bump FIRMWARE_VERSION to 3.28.5",
+          "description": "Apply sensor setup on the test hub without a restart and start the test countdown when the first fresh measurement is recorded.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
           "repo_name": "glaecier-sensorhub-data-collector"
@@ -2525,7 +2563,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Floating Platform Motion",
@@ -2556,7 +2594,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Water System Temperatures",
@@ -2594,7 +2632,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Lounge Floor Temperature",
@@ -2625,7 +2663,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "MOG Tank Water Sensor",
@@ -2656,7 +2694,7 @@
           "notes": "Old registry label was 'MOG Tank Cycle Count'.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Floating Platform Motion",
@@ -2687,7 +2725,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Hallway CO2 Pressure",
@@ -2718,7 +2756,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Lounge CO2 Pressure",
@@ -2749,7 +2787,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Sauna Power Consumption",
@@ -2780,7 +2818,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Sauna Temperature and Humidity",
@@ -2811,7 +2849,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Ventilation Boost Button",
@@ -2893,7 +2931,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Water Heater Power Consumption",
@@ -2924,7 +2962,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Water Meter",
@@ -2955,7 +2993,7 @@
           "notes": "MAC recovered from the old device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Water Tank Temperatures",
@@ -2987,7 +3025,7 @@
           "notes": "Sensor ID prefixes: PH = Pre Heater tank (virtual 0), MH = Main Heater tank (virtual 1).",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Main Power In",
@@ -3018,7 +3056,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Sauna Floor Temperature",
@@ -3100,7 +3138,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         },
         {
           "name": "Water Heater Power",
@@ -3131,7 +3169,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.28.5"
+          "target_version": "v3.28.7"
         }
       ]
     },
@@ -3143,7 +3181,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-11-30 05:53:28",
+      "last_updated": "2026-11-30 18:12:03",
       "tracks": [
         {
           "id": "heat-controller",
@@ -3233,18 +3271,40 @@
       ]
     }
   ],
-  "latest_version": "v3.28.5",
-  "latest_version_label": "v3.28.5",
+  "latest_version": "v3.28.7",
+  "latest_version_label": "v3.28.7",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-11-26 15:12:39",
+  "last_commit_date": "2026-11-30 11:46:25",
   "version_changes": [
+    {
+      "version": "v3.28.7",
+      "date": "2026-11-30",
+      "components": [
+        "core"
+      ],
+      "description": "Bump FIRMWARE_VERSION to 3.28.7",
+      "track": "sensor-hub",
+      "track_label": "Sensor Hub",
+      "repo_name": "glaecier-sensorhub-data-collector"
+    },
+    {
+      "version": "v3.28.6",
+      "date": "2026-11-30",
+      "components": [
+        "digital"
+      ],
+      "description": "Resolve digital state and switch enabled on physical screens; add full-width chlorine alarm cards; record chlorine device identity and pool-weight profile renames.",
+      "track": "sensor-hub",
+      "track_label": "Sensor Hub",
+      "repo_name": "glaecier-sensorhub-data-collector"
+    },
     {
       "version": "v3.28.5",
       "date": "2026-11-26",
       "components": [
         "core"
       ],
-      "description": "Bump FIRMWARE_VERSION to 3.28.5",
+      "description": "Apply sensor setup on the test hub without a restart and start the test countdown when the first fresh measurement is recorded.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
       "repo_name": "glaecier-sensorhub-data-collector"
@@ -4719,7 +4779,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Floating Platform Motion",
@@ -4750,7 +4810,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Water System Temperatures",
@@ -4788,7 +4848,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Lounge Floor Temperature",
@@ -4819,7 +4879,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "MOG Tank Water Sensor",
@@ -4850,7 +4910,7 @@
       "notes": "Old registry label was 'MOG Tank Cycle Count'.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Floating Platform Motion",
@@ -4881,7 +4941,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Hallway CO2 Pressure",
@@ -4912,7 +4972,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Lounge CO2 Pressure",
@@ -4943,7 +5003,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Sauna Power Consumption",
@@ -4974,7 +5034,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Sauna Temperature and Humidity",
@@ -5005,7 +5065,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Ventilation Boost Button",
@@ -5087,7 +5147,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Water Heater Power Consumption",
@@ -5118,7 +5178,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Water Meter",
@@ -5149,7 +5209,7 @@
       "notes": "MAC recovered from the old device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Water Tank Temperatures",
@@ -5181,7 +5241,7 @@
       "notes": "Sensor ID prefixes: PH = Pre Heater tank (virtual 0), MH = Main Heater tank (virtual 1).",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Main Power In",
@@ -5212,7 +5272,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Sauna Floor Temperature",
@@ -5294,7 +5354,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     },
     {
       "name": "Water Heater Power",
@@ -5325,7 +5385,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.28.5"
+      "target_version": "v3.28.7"
     }
   ]
 }
