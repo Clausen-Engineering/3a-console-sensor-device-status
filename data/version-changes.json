@@ -1,16 +1,24 @@
 {
-  "latest_version": "v3.28.5",
+  "latest_version": "v3.28.6",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-11-26 15:12:39",
-  "last_updated": "2026-11-26 14:12:54",
+  "last_commit_date": "2026-11-30 11:28:04",
+  "last_updated": "2026-11-30 10:28:19",
   "version_changes": [
+    {
+      "version": "v3.28.6",
+      "date": "2026-11-30",
+      "components": [
+        "core"
+      ],
+      "description": "Bump FIRMWARE_VERSION to 3.28.6"
+    },
     {
       "version": "v3.28.5",
       "date": "2026-11-26",
       "components": [
         "core"
       ],
-      "description": "Bump FIRMWARE_VERSION to 3.28.5"
+      "description": "Apply sensor setup on the test hub without a restart and start the test countdown when the first fresh measurement is recorded."
     },
     {
       "version": "v3.28.4",
