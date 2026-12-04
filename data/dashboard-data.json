@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-03 19:15:39",
+  "last_updated": "2026-12-04 12:42:16",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.28.7",
       "latest_version_label": "v3.28.7",
       "last_commit_date": "2026-11-30 11:46:25",
-      "last_updated": "2026-12-03 19:15:39",
+      "last_updated": "2026-12-04 12:42:16",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2621,23 +2621,7 @@
           "pending_ota_version": "",
           "pending_ota_source": "",
           "pending_ota_created": "",
-          "ota_history": [
-            {
-              "date": "2026-12-02T21:01:44.725904Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-01T20:59:22.845284Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-11-30T20:56:58.642068Z",
-              "version": "",
-              "version_code": null
-            }
-          ],
+          "ota_history": [],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
@@ -3191,7 +3175,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-03 19:15:39",
+      "last_updated": "2026-12-04 12:42:16",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4847,23 +4831,7 @@
       "pending_ota_version": "",
       "pending_ota_source": "",
       "pending_ota_created": "",
-      "ota_history": [
-        {
-          "date": "2026-12-02T21:01:44.725904Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-01T20:59:22.845284Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-11-30T20:56:58.642068Z",
-          "version": "",
-          "version_code": null
-        }
-      ],
+      "ota_history": [],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
