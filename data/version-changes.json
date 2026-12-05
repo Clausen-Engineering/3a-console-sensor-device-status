@@ -1,16 +1,24 @@
 {
-  "latest_version": "v3.29.1",
+  "latest_version": "v3.29.2",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-12-04 21:08:27",
-  "last_updated": "2026-12-04 20:08:52",
+  "last_commit_date": "2026-12-05 12:16:51",
+  "last_updated": "2026-12-05 11:26:10",
   "version_changes": [
+    {
+      "version": "v3.29.2",
+      "date": "2026-12-05",
+      "components": [
+        "core"
+      ],
+      "description": "Report settings and OTA check health separately from collector measurements in 3.29.2"
+    },
     {
       "version": "v3.29.1",
       "date": "2026-12-04",
       "components": [
         "core"
       ],
-      "description": "Bump FIRMWARE_VERSION to 3.29.1"
+      "description": "Bound OTA download retries, back off between failed attempts, and distinguish download resets from rollbacks in failure reports. Share OTA builds by board and archive the retired pool gyroscope profile."
     },
     {
       "version": "v3.29.0",
