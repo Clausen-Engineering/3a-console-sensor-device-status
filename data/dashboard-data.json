@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-06 05:32:50",
+  "last_updated": "2026-12-06 15:06:59",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.29.2",
       "latest_version_label": "v3.29.2",
       "last_commit_date": "2026-12-05 12:16:51",
-      "last_updated": "2026-12-06 05:32:50",
+      "last_updated": "2026-12-06 15:06:59",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2566,6 +2566,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-06T11:37:05.442924Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-05T11:35:27.034228Z",
               "version": "",
               "version_code": null
@@ -2609,11 +2614,6 @@
               "date": "2026-09-24T21:46:34.707518Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-09-23T21:38:27.186785Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "Digital emergency button monitor",
@@ -2647,7 +2647,13 @@
           "pending_ota_version": "",
           "pending_ota_source": "",
           "pending_ota_created": "",
-          "ota_history": [],
+          "ota_history": [
+            {
+              "date": "2026-12-06T11:39:19.345757Z",
+              "version": "",
+              "version_code": null
+            }
+          ],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
@@ -2866,6 +2872,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-06T11:41:50.644345Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-05T11:40:10.248313Z",
               "version": "",
               "version_code": null
@@ -2907,11 +2918,6 @@
             },
             {
               "date": "2026-09-25T03:43:40.095594Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-09-24T03:43:38.669610Z",
               "version": "",
               "version_code": null
             }
@@ -3010,6 +3016,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-06T11:44:35.084872Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-05T11:42:41.745578Z",
               "version": "",
               "version_code": null
@@ -3051,11 +3062,6 @@
             },
             {
               "date": "2026-09-24T15:01:05.524847Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-09-23T14:46:04.824257Z",
               "version": "",
               "version_code": null
             }
@@ -3201,7 +3207,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-06 05:32:50",
+      "last_updated": "2026-12-06 15:06:59",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4778,6 +4784,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-06T11:37:05.442924Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-05T11:35:27.034228Z",
           "version": "",
           "version_code": null
@@ -4821,11 +4832,6 @@
           "date": "2026-09-24T21:46:34.707518Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-09-23T21:38:27.186785Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "Digital emergency button monitor",
@@ -4859,7 +4865,13 @@
       "pending_ota_version": "",
       "pending_ota_source": "",
       "pending_ota_created": "",
-      "ota_history": [],
+      "ota_history": [
+        {
+          "date": "2026-12-06T11:39:19.345757Z",
+          "version": "",
+          "version_code": null
+        }
+      ],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
@@ -5078,6 +5090,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-06T11:41:50.644345Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-05T11:40:10.248313Z",
           "version": "",
           "version_code": null
@@ -5119,11 +5136,6 @@
         },
         {
           "date": "2026-09-25T03:43:40.095594Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-09-24T03:43:38.669610Z",
           "version": "",
           "version_code": null
         }
@@ -5222,6 +5234,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-06T11:44:35.084872Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-05T11:42:41.745578Z",
           "version": "",
           "version_code": null
@@ -5263,11 +5280,6 @@
         },
         {
           "date": "2026-09-24T15:01:05.524847Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-09-23T14:46:04.824257Z",
           "version": "",
           "version_code": null
         }
