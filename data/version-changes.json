@@ -1,16 +1,24 @@
 {
-  "latest_version": "v3.29.2",
+  "latest_version": "v3.30.0",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-12-05 12:16:51",
-  "last_updated": "2026-12-05 11:26:10",
+  "last_commit_date": "2026-12-10 17:16:26",
+  "last_updated": "2026-12-10 16:16:45",
   "version_changes": [
+    {
+      "version": "v3.30.0",
+      "date": "2026-12-10",
+      "components": [
+        "core"
+      ],
+      "description": "Bump FIRMWARE_VERSION to 3.30.0"
+    },
     {
       "version": "v3.29.2",
       "date": "2026-12-05",
       "components": [
         "core"
       ],
-      "description": "Report settings and OTA check health separately from collector measurements in 3.29.2"
+      "description": "Send compact master check health, report settings and OTA failures, and identify log-triggered changes while preserving board-specific OTA behavior."
     },
     {
       "version": "v3.29.1",
