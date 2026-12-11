@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-10 21:53:24",
+  "last_updated": "2026-12-11 13:24:20",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.30.0",
       "latest_version_label": "v3.30.0",
       "last_commit_date": "2026-12-10 17:16:26",
-      "last_updated": "2026-12-10 21:53:24",
+      "last_updated": "2026-12-11 13:24:20",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2585,6 +2585,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-11T11:50:47.132141Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-10T11:49:00.747849Z",
               "version": "",
               "version_code": null
@@ -2628,11 +2633,6 @@
               "date": "2026-09-29T16:02:01.244251Z",
               "version": "v3.26.0",
               "version_code": 3260000
-            },
-            {
-              "date": "2026-09-28T22:00:59.833202Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "Digital emergency button monitor",
@@ -2667,6 +2667,11 @@
           "pending_ota_source": "",
           "pending_ota_created": "",
           "ota_history": [
+            {
+              "date": "2026-12-11T11:48:46.877199Z",
+              "version": "",
+              "version_code": null
+            },
             {
               "date": "2026-12-10T11:46:56.320544Z",
               "version": "",
@@ -2891,6 +2896,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-11T11:51:15.611544Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-10T11:49:25.711373Z",
               "version": "",
               "version_code": null
@@ -2934,11 +2944,6 @@
               "date": "2026-09-29T18:46:24.590857Z",
               "version": "v3.26.0",
               "version_code": 3260000
-            },
-            {
-              "date": "2026-09-29T04:28:42.020955Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "1-Wire floor temperature sensors",
@@ -3035,6 +3040,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-11T11:54:53.268778Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-10T11:53:02.626805Z",
               "version": "",
               "version_code": null
@@ -3076,11 +3086,6 @@
             },
             {
               "date": "2026-09-29T15:53:53.913957Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-09-28T15:38:53.299378Z",
               "version": "",
               "version_code": null
             }
@@ -3226,7 +3231,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-10 21:53:24",
+      "last_updated": "2026-12-11 13:24:20",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4814,6 +4819,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-11T11:50:47.132141Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-10T11:49:00.747849Z",
           "version": "",
           "version_code": null
@@ -4857,11 +4867,6 @@
           "date": "2026-09-29T16:02:01.244251Z",
           "version": "v3.26.0",
           "version_code": 3260000
-        },
-        {
-          "date": "2026-09-28T22:00:59.833202Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "Digital emergency button monitor",
@@ -4896,6 +4901,11 @@
       "pending_ota_source": "",
       "pending_ota_created": "",
       "ota_history": [
+        {
+          "date": "2026-12-11T11:48:46.877199Z",
+          "version": "",
+          "version_code": null
+        },
         {
           "date": "2026-12-10T11:46:56.320544Z",
           "version": "",
@@ -5120,6 +5130,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-11T11:51:15.611544Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-10T11:49:25.711373Z",
           "version": "",
           "version_code": null
@@ -5163,11 +5178,6 @@
           "date": "2026-09-29T18:46:24.590857Z",
           "version": "v3.26.0",
           "version_code": 3260000
-        },
-        {
-          "date": "2026-09-29T04:28:42.020955Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "1-Wire floor temperature sensors",
@@ -5264,6 +5274,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-11T11:54:53.268778Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-10T11:53:02.626805Z",
           "version": "",
           "version_code": null
@@ -5305,11 +5320,6 @@
         },
         {
           "date": "2026-09-29T15:53:53.913957Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-09-28T15:38:53.299378Z",
           "version": "",
           "version_code": null
         }
