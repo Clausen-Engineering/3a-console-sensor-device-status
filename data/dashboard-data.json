@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-13 03:48:59",
+  "last_updated": "2026-12-13 20:49:18",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.30.0",
       "latest_version_label": "v3.30.0",
       "last_commit_date": "2026-12-10 17:16:26",
-      "last_updated": "2026-12-13 03:48:59",
+      "last_updated": "2026-12-13 20:49:18",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2666,23 +2666,7 @@
           "pending_ota_version": "",
           "pending_ota_source": "",
           "pending_ota_created": "",
-          "ota_history": [
-            {
-              "date": "2026-12-12T11:50:38.147531Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-11T11:48:46.877199Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-10T11:46:56.320544Z",
-              "version": "",
-              "version_code": null
-            }
-          ],
+          "ota_history": [],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
@@ -2901,6 +2885,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-13T11:54:55.602989Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-12T11:53:06.505008Z",
               "version": "",
               "version_code": null
@@ -2944,11 +2933,6 @@
               "date": "2026-12-04T18:50:07.265619Z",
               "version": "v3.29.0",
               "version_code": 3290000
-            },
-            {
-              "date": "2026-12-04T18:48:21.409156Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "1-Wire floor temperature sensors",
@@ -3045,6 +3029,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-13T11:58:29.490061Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-12T11:56:38.791266Z",
               "version": "",
               "version_code": null
@@ -3088,11 +3077,6 @@
               "date": "2026-12-04T18:10:41.648832Z",
               "version": "v3.29.0",
               "version_code": 3290000
-            },
-            {
-              "date": "2026-12-04T18:08:54.750690Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "Ventilation boost action button",
@@ -3236,7 +3220,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-13 03:48:59",
+      "last_updated": "2026-12-13 20:49:18",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4905,23 +4889,7 @@
       "pending_ota_version": "",
       "pending_ota_source": "",
       "pending_ota_created": "",
-      "ota_history": [
-        {
-          "date": "2026-12-12T11:50:38.147531Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-11T11:48:46.877199Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-10T11:46:56.320544Z",
-          "version": "",
-          "version_code": null
-        }
-      ],
+      "ota_history": [],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
@@ -5140,6 +5108,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-13T11:54:55.602989Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-12T11:53:06.505008Z",
           "version": "",
           "version_code": null
@@ -5183,11 +5156,6 @@
           "date": "2026-12-04T18:50:07.265619Z",
           "version": "v3.29.0",
           "version_code": 3290000
-        },
-        {
-          "date": "2026-12-04T18:48:21.409156Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "1-Wire floor temperature sensors",
@@ -5284,6 +5252,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-13T11:58:29.490061Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-12T11:56:38.791266Z",
           "version": "",
           "version_code": null
@@ -5327,11 +5300,6 @@
           "date": "2026-12-04T18:10:41.648832Z",
           "version": "v3.29.0",
           "version_code": 3290000
-        },
-        {
-          "date": "2026-12-04T18:08:54.750690Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "Ventilation boost action button",
