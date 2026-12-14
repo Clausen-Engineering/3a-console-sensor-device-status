@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-13 20:49:18",
+  "last_updated": "2026-12-14 12:08:59",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.30.0",
       "latest_version_label": "v3.30.0",
       "last_commit_date": "2026-12-10 17:16:26",
-      "last_updated": "2026-12-13 20:49:18",
+      "last_updated": "2026-12-14 12:08:59",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2585,6 +2585,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-13T20:58:22.731841Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-12T20:56:50.711940Z",
               "version": "",
               "version_code": null
@@ -2628,11 +2633,6 @@
               "date": "2026-12-05T11:35:27.034228Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-05T04:03:39.250301Z",
-              "version": "v3.29.0",
-              "version_code": 3290000
             }
           ],
           "sensor_summary": "Digital emergency button monitor",
@@ -2666,7 +2666,13 @@
           "pending_ota_version": "",
           "pending_ota_source": "",
           "pending_ota_created": "",
-          "ota_history": [],
+          "ota_history": [
+            {
+              "date": "2026-12-14T11:54:18.932135Z",
+              "version": "",
+              "version_code": null
+            }
+          ],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
@@ -2885,6 +2891,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-14T11:56:45.749736Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-13T11:54:55.602989Z",
               "version": "",
               "version_code": null
@@ -2928,11 +2939,6 @@
               "date": "2026-12-05T11:40:10.248313Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-04T18:50:07.265619Z",
-              "version": "v3.29.0",
-              "version_code": 3290000
             }
           ],
           "sensor_summary": "1-Wire floor temperature sensors",
@@ -3029,6 +3035,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-14T12:00:14.973808Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-13T11:58:29.490061Z",
               "version": "",
               "version_code": null
@@ -3072,11 +3083,6 @@
               "date": "2026-12-05T11:42:41.745578Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-04T18:10:41.648832Z",
-              "version": "v3.29.0",
-              "version_code": 3290000
             }
           ],
           "sensor_summary": "Ventilation boost action button",
@@ -3220,7 +3226,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-13 20:49:18",
+      "last_updated": "2026-12-14 12:08:59",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4808,6 +4814,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-13T20:58:22.731841Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-12T20:56:50.711940Z",
           "version": "",
           "version_code": null
@@ -4851,11 +4862,6 @@
           "date": "2026-12-05T11:35:27.034228Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-12-05T04:03:39.250301Z",
-          "version": "v3.29.0",
-          "version_code": 3290000
         }
       ],
       "sensor_summary": "Digital emergency button monitor",
@@ -4889,7 +4895,13 @@
       "pending_ota_version": "",
       "pending_ota_source": "",
       "pending_ota_created": "",
-      "ota_history": [],
+      "ota_history": [
+        {
+          "date": "2026-12-14T11:54:18.932135Z",
+          "version": "",
+          "version_code": null
+        }
+      ],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
@@ -5108,6 +5120,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-14T11:56:45.749736Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-13T11:54:55.602989Z",
           "version": "",
           "version_code": null
@@ -5151,11 +5168,6 @@
           "date": "2026-12-05T11:40:10.248313Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-12-04T18:50:07.265619Z",
-          "version": "v3.29.0",
-          "version_code": 3290000
         }
       ],
       "sensor_summary": "1-Wire floor temperature sensors",
@@ -5252,6 +5264,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-14T12:00:14.973808Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-13T11:58:29.490061Z",
           "version": "",
           "version_code": null
@@ -5295,11 +5312,6 @@
           "date": "2026-12-05T11:42:41.745578Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-12-04T18:10:41.648832Z",
-          "version": "v3.29.0",
-          "version_code": 3290000
         }
       ],
       "sensor_summary": "Ventilation boost action button",
