@@ -268,9 +268,9 @@
             "core"
           ],
           "location": "Technician room",
-          "last_firmware_update": "2026-12-05",
+          "last_firmware_update": "2026-12-16",
           "first_installed": "2026-05-29",
-          "installed_firmware_version": "v3.29.2",
+          "installed_firmware_version": "v3.30.0",
           "sensor_summary": "1-Wire water system temperatures with virtual sensors"
         },
         {

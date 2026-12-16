@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-16 08:19:51",
+  "last_updated": "2026-12-16 20:43:08",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.30.0",
       "latest_version_label": "v3.30.0",
       "last_commit_date": "2026-12-10 17:16:26",
-      "last_updated": "2026-12-16 08:19:51",
+      "last_updated": "2026-12-16 20:43:08",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2645,7 +2645,7 @@
           "name": "Water System Temperatures",
           "mac": "3c:0f:02:c7:bc:48",
           "device_id": "a6b7582c-3975-4f08-b988-afa8353dfad9",
-          "version": "v3.29.2",
+          "version": "v3.30.0",
           "components": [
             "core",
             "onewire",
@@ -2655,18 +2655,39 @@
           "ota_capable": true,
           "hardware_eol": false,
           "hardware_max_firmware": "",
-          "reported_version": "",
-          "version_source": "registry",
+          "reported_version": "v3.30.0",
+          "version_source": "reported",
           "version_mismatch": false,
           "battery_level": null,
           "location": "Technician room",
-          "last_deployed": "2026-12-05",
+          "last_deployed": "2026-12-16",
           "initial_deployed": "2026-05-29",
-          "declared_deployment_version": "v3.29.2",
+          "declared_deployment_version": "v3.30.0",
           "pending_ota_version": "",
           "pending_ota_source": "",
           "pending_ota_created": "",
-          "ota_history": [],
+          "ota_history": [
+            {
+              "date": "2026-12-16T10:04:11.764109Z",
+              "version": "",
+              "version_code": null
+            },
+            {
+              "date": "2026-12-16T09:59:40.656851Z",
+              "version": "",
+              "version_code": null
+            },
+            {
+              "date": "2026-12-16T09:36:09.776054Z",
+              "version": "",
+              "version_code": null
+            },
+            {
+              "date": "2026-12-16T09:36:02.204337Z",
+              "version": "",
+              "version_code": null
+            }
+          ],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
@@ -2885,6 +2906,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-16T12:00:20.864311Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-15T11:58:35.501784Z",
               "version": "",
               "version_code": null
@@ -2926,11 +2952,6 @@
             },
             {
               "date": "2026-12-07T11:43:45.586963Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-06T11:41:50.644345Z",
               "version": "",
               "version_code": null
             }
@@ -3029,6 +3050,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-16T12:04:36.609820Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-15T12:02:45.656259Z",
               "version": "",
               "version_code": null
@@ -3070,11 +3096,6 @@
             },
             {
               "date": "2026-12-07T11:46:30.648038Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-06T11:44:35.084872Z",
               "version": "",
               "version_code": null
             }
@@ -3220,7 +3241,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-16 08:19:51",
+      "last_updated": "2026-12-16 20:43:08",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4868,7 +4889,7 @@
       "name": "Water System Temperatures",
       "mac": "3c:0f:02:c7:bc:48",
       "device_id": "a6b7582c-3975-4f08-b988-afa8353dfad9",
-      "version": "v3.29.2",
+      "version": "v3.30.0",
       "components": [
         "core",
         "onewire",
@@ -4878,18 +4899,39 @@
       "ota_capable": true,
       "hardware_eol": false,
       "hardware_max_firmware": "",
-      "reported_version": "",
-      "version_source": "registry",
+      "reported_version": "v3.30.0",
+      "version_source": "reported",
       "version_mismatch": false,
       "battery_level": null,
       "location": "Technician room",
-      "last_deployed": "2026-12-05",
+      "last_deployed": "2026-12-16",
       "initial_deployed": "2026-05-29",
-      "declared_deployment_version": "v3.29.2",
+      "declared_deployment_version": "v3.30.0",
       "pending_ota_version": "",
       "pending_ota_source": "",
       "pending_ota_created": "",
-      "ota_history": [],
+      "ota_history": [
+        {
+          "date": "2026-12-16T10:04:11.764109Z",
+          "version": "",
+          "version_code": null
+        },
+        {
+          "date": "2026-12-16T09:59:40.656851Z",
+          "version": "",
+          "version_code": null
+        },
+        {
+          "date": "2026-12-16T09:36:09.776054Z",
+          "version": "",
+          "version_code": null
+        },
+        {
+          "date": "2026-12-16T09:36:02.204337Z",
+          "version": "",
+          "version_code": null
+        }
+      ],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
@@ -5108,6 +5150,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-16T12:00:20.864311Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-15T11:58:35.501784Z",
           "version": "",
           "version_code": null
@@ -5149,11 +5196,6 @@
         },
         {
           "date": "2026-12-07T11:43:45.586963Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-06T11:41:50.644345Z",
           "version": "",
           "version_code": null
         }
@@ -5252,6 +5294,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-16T12:04:36.609820Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-15T12:02:45.656259Z",
           "version": "",
           "version_code": null
@@ -5293,11 +5340,6 @@
         },
         {
           "date": "2026-12-07T11:46:30.648038Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-06T11:44:35.084872Z",
           "version": "",
           "version_code": null
         }
