@@ -1,16 +1,24 @@
 {
-  "latest_version": "v3.30.1",
+  "latest_version": "v3.31.0",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-12-17 13:15:37",
-  "last_updated": "2026-12-17 12:15:50",
+  "last_commit_date": "2026-12-17 13:32:13",
+  "last_updated": "2026-12-17 12:32:32",
   "version_changes": [
     {
-      "version": "v3.30.1",
+      "version": "v3.31.0",
       "date": "2026-12-17",
       "components": [
         "core"
       ],
-      "description": "Bump FIRMWARE_VERSION to 3.30.1"
+      "description": "Bump FIRMWARE_VERSION to 3.31.0"
+    },
+    {
+      "version": "v3.30.1",
+      "date": "2026-12-17",
+      "components": [
+        "MODBUS"
+      ],
+      "description": "Migrate pulse and action counters to sensor IDs with retryable persistence. Limit Modbus simulation to test hubs and fix firmware warnings."
     },
     {
       "version": "v3.30.0",
