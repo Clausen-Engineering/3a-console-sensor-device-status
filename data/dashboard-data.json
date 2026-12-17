@@ -1,31 +1,39 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-17 12:16:15",
+  "last_updated": "2026-12-17 21:44:07",
   "sections": [
     {
       "id": "sensor-hub",
       "label": "Sensor Hub",
       "description": "ESP32 sensor-hub fleet based on glaecier-sensorhub-data-collector.",
       "repo_name": "glaecier-sensorhub-data-collector",
-      "latest_version": "v3.30.1",
-      "latest_version_label": "v3.30.1",
-      "last_commit_date": "2026-12-17 13:15:37",
-      "last_updated": "2026-12-17 12:16:15",
+      "latest_version": "v3.31.0",
+      "latest_version_label": "v3.31.0",
+      "last_commit_date": "2026-12-17 13:32:13",
+      "last_updated": "2026-12-17 21:44:07",
       "tracks": [
         {
           "id": "sensor-hub",
           "label": "Sensor Hub",
           "repo_name": "glaecier-sensorhub-data-collector",
-          "latest_version": "v3.30.1",
-          "last_commit_date": "2026-12-17 13:15:37",
+          "latest_version": "v3.31.0",
+          "last_commit_date": "2026-12-17 13:32:13",
           "version_changes": [
             {
-              "version": "v3.30.1",
+              "version": "v3.31.0",
               "date": "2026-12-17",
               "components": [
                 "core"
               ],
-              "description": "Bump FIRMWARE_VERSION to 3.30.1"
+              "description": "Bump FIRMWARE_VERSION to 3.31.0"
+            },
+            {
+              "version": "v3.30.1",
+              "date": "2026-12-17",
+              "components": [
+                "MODBUS"
+              ],
+              "description": "Migrate pulse and action counters to sensor IDs with retryable persistence. Limit Modbus simulation to test hubs and fix firmware warnings."
             },
             {
               "version": "v3.30.0",
@@ -1101,12 +1109,23 @@
       ],
       "version_changes": [
         {
-          "version": "v3.30.1",
+          "version": "v3.31.0",
           "date": "2026-12-17",
           "components": [
             "core"
           ],
-          "description": "Bump FIRMWARE_VERSION to 3.30.1",
+          "description": "Bump FIRMWARE_VERSION to 3.31.0",
+          "track": "sensor-hub",
+          "track_label": "Sensor Hub",
+          "repo_name": "glaecier-sensorhub-data-collector"
+        },
+        {
+          "version": "v3.30.1",
+          "date": "2026-12-17",
+          "components": [
+            "MODBUS"
+          ],
+          "description": "Migrate pulse and action counters to sensor IDs with retryable persistence. Limit Modbus simulation to test hubs and fix firmware warnings.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
           "repo_name": "glaecier-sensorhub-data-collector"
@@ -2604,6 +2623,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-17T21:14:27.531313Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-16T21:08:29.778300Z",
               "version": "",
               "version_code": null
@@ -2647,18 +2671,13 @@
               "date": "2026-12-09T11:47:07.766573Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-08T11:40:55.055093Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "Digital emergency button monitor",
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Water System Temperatures",
@@ -2700,23 +2719,13 @@
               "date": "2026-12-16T09:59:40.656851Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-16T09:36:09.776054Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-16T09:36:02.204337Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Lounge Floor Temperature",
@@ -2747,7 +2756,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Main Power In",
@@ -2778,7 +2787,7 @@
           "notes": "The Console confirms the active MAC and UUID. Hardware revision, installed version and deployment date are from the device registry; the latest Console log does not report a firmware version. This v1.3 board uses USB updates through v2.16.1.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "MOG Tank Water Sensor",
@@ -2809,7 +2818,7 @@
           "notes": "Old registry label was 'MOG Tank Cycle Count'.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Floating Platform Motion",
@@ -2840,7 +2849,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Hallway CO2 Pressure",
@@ -2871,7 +2880,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Lounge CO2 Pressure",
@@ -2902,7 +2911,7 @@
           "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Sauna Floor Temperature",
@@ -2984,7 +2993,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Sauna Power Consumption",
@@ -3015,7 +3024,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Sauna Temperature and Humidity",
@@ -3046,7 +3055,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Ventilation Boost Button",
@@ -3128,7 +3137,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Water Heater Power Consumption",
@@ -3159,7 +3168,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Water Meter",
@@ -3190,7 +3199,7 @@
           "notes": "MAC recovered from the old device registry. Deployment dates and installed version are still missing.",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Water Tank Temperatures",
@@ -3222,7 +3231,7 @@
           "notes": "Sensor ID prefixes: PH = Pre Heater tank (virtual 0), MH = Main Heater tank (virtual 1).",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         },
         {
           "name": "Water Heater Power",
@@ -3253,7 +3262,7 @@
           "notes": "",
           "track": "sensor-hub",
           "track_label": "Sensor Hub",
-          "target_version": "v3.30.1"
+          "target_version": "v3.31.0"
         }
       ]
     },
@@ -3265,7 +3274,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-17 12:16:15",
+      "last_updated": "2026-12-17 21:44:07",
       "tracks": [
         {
           "id": "heat-controller",
@@ -3355,18 +3364,29 @@
       ]
     }
   ],
-  "latest_version": "v3.30.1",
-  "latest_version_label": "v3.30.1",
+  "latest_version": "v3.31.0",
+  "latest_version_label": "v3.31.0",
   "repo_name": "glaecier-sensorhub-data-collector",
-  "last_commit_date": "2026-12-17 13:15:37",
+  "last_commit_date": "2026-12-17 13:32:13",
   "version_changes": [
     {
-      "version": "v3.30.1",
+      "version": "v3.31.0",
       "date": "2026-12-17",
       "components": [
         "core"
       ],
-      "description": "Bump FIRMWARE_VERSION to 3.30.1",
+      "description": "Bump FIRMWARE_VERSION to 3.31.0",
+      "track": "sensor-hub",
+      "track_label": "Sensor Hub",
+      "repo_name": "glaecier-sensorhub-data-collector"
+    },
+    {
+      "version": "v3.30.1",
+      "date": "2026-12-17",
+      "components": [
+        "MODBUS"
+      ],
+      "description": "Migrate pulse and action counters to sensor IDs with retryable persistence. Limit Modbus simulation to test hubs and fix firmware warnings.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
       "repo_name": "glaecier-sensorhub-data-collector"
@@ -4864,6 +4884,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-17T21:14:27.531313Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-16T21:08:29.778300Z",
           "version": "",
           "version_code": null
@@ -4907,18 +4932,13 @@
           "date": "2026-12-09T11:47:07.766573Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-12-08T11:40:55.055093Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "Digital emergency button monitor",
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Water System Temperatures",
@@ -4960,23 +4980,13 @@
           "date": "2026-12-16T09:59:40.656851Z",
           "version": "",
           "version_code": null
-        },
-        {
-          "date": "2026-12-16T09:36:09.776054Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-16T09:36:02.204337Z",
-          "version": "",
-          "version_code": null
         }
       ],
       "sensor_summary": "1-Wire water system temperatures with virtual sensors",
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Lounge Floor Temperature",
@@ -5007,7 +5017,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Main Power In",
@@ -5038,7 +5048,7 @@
       "notes": "The Console confirms the active MAC and UUID. Hardware revision, installed version and deployment date are from the device registry; the latest Console log does not report a firmware version. This v1.3 board uses USB updates through v2.16.1.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "MOG Tank Water Sensor",
@@ -5069,7 +5079,7 @@
       "notes": "Old registry label was 'MOG Tank Cycle Count'.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Floating Platform Motion",
@@ -5100,7 +5110,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Hallway CO2 Pressure",
@@ -5131,7 +5141,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Lounge CO2 Pressure",
@@ -5162,7 +5172,7 @@
       "notes": "MAC recovered from the device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Sauna Floor Temperature",
@@ -5244,7 +5254,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Sauna Power Consumption",
@@ -5275,7 +5285,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Sauna Temperature and Humidity",
@@ -5306,7 +5316,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Ventilation Boost Button",
@@ -5388,7 +5398,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Water Heater Power Consumption",
@@ -5419,7 +5429,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Water Meter",
@@ -5450,7 +5460,7 @@
       "notes": "MAC recovered from the old device registry. Deployment dates and installed version are still missing.",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Water Tank Temperatures",
@@ -5482,7 +5492,7 @@
       "notes": "Sensor ID prefixes: PH = Pre Heater tank (virtual 0), MH = Main Heater tank (virtual 1).",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     },
     {
       "name": "Water Heater Power",
@@ -5513,7 +5523,7 @@
       "notes": "",
       "track": "sensor-hub",
       "track_label": "Sensor Hub",
-      "target_version": "v3.30.1"
+      "target_version": "v3.31.0"
     }
   ]
 }
