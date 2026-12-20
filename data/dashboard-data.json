@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-20 11:32:20",
+  "last_updated": "2026-12-20 16:44:08",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.31.0",
       "latest_version_label": "v3.31.0",
       "last_commit_date": "2026-12-17 13:32:13",
-      "last_updated": "2026-12-20 11:32:20",
+      "last_updated": "2026-12-20 16:44:08",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2934,6 +2934,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-20T12:07:50.721677Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-19T12:05:56.014104Z",
               "version": "",
               "version_code": null
@@ -2975,11 +2980,6 @@
             },
             {
               "date": "2026-12-11T11:51:15.611544Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-10T11:49:25.711373Z",
               "version": "",
               "version_code": null
             }
@@ -3078,6 +3078,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-20T12:11:53.946434Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-19T12:10:03.332140Z",
               "version": "",
               "version_code": null
@@ -3119,11 +3124,6 @@
             },
             {
               "date": "2026-12-11T11:54:53.268778Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-10T11:53:02.626805Z",
               "version": "",
               "version_code": null
             }
@@ -3269,7 +3269,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-20 11:32:20",
+      "last_updated": "2026-12-20 16:44:08",
       "tracks": [
         {
           "id": "heat-controller",
@@ -5190,6 +5190,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-20T12:07:50.721677Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-19T12:05:56.014104Z",
           "version": "",
           "version_code": null
@@ -5231,11 +5236,6 @@
         },
         {
           "date": "2026-12-11T11:51:15.611544Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-10T11:49:25.711373Z",
           "version": "",
           "version_code": null
         }
@@ -5334,6 +5334,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-20T12:11:53.946434Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-19T12:10:03.332140Z",
           "version": "",
           "version_code": null
@@ -5375,11 +5380,6 @@
         },
         {
           "date": "2026-12-11T11:54:53.268778Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-10T11:53:02.626805Z",
           "version": "",
           "version_code": null
         }
