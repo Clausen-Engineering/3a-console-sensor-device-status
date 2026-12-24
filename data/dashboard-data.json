@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-24 04:41:50",
+  "last_updated": "2026-12-24 13:08:32",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.31.0",
       "latest_version_label": "v3.31.0",
       "last_commit_date": "2026-12-17 13:32:13",
-      "last_updated": "2026-12-24 04:41:50",
+      "last_updated": "2026-12-24 13:08:32",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2706,12 +2706,12 @@
           "pending_ota_created": "",
           "ota_history": [
             {
-              "date": "2026-12-23T10:15:24.709086Z",
+              "date": "2026-12-24T10:16:19.396731Z",
               "version": "",
               "version_code": null
             },
             {
-              "date": "2026-12-22T10:14:30.024045Z",
+              "date": "2026-12-23T10:15:24.709086Z",
               "version": "",
               "version_code": null
             }
@@ -2934,6 +2934,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-24T12:15:21.634091Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-23T12:13:40.827745Z",
               "version": "",
               "version_code": null
@@ -2975,11 +2980,6 @@
             },
             {
               "date": "2026-12-15T11:58:35.501784Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-14T11:56:45.749736Z",
               "version": "",
               "version_code": null
             }
@@ -3078,6 +3078,11 @@
           "pending_ota_created": "",
           "ota_history": [
             {
+              "date": "2026-12-24T12:19:01.429148Z",
+              "version": "",
+              "version_code": null
+            },
+            {
               "date": "2026-12-23T12:17:16.327061Z",
               "version": "",
               "version_code": null
@@ -3119,11 +3124,6 @@
             },
             {
               "date": "2026-12-15T12:02:45.656259Z",
-              "version": "",
-              "version_code": null
-            },
-            {
-              "date": "2026-12-14T12:00:14.973808Z",
               "version": "",
               "version_code": null
             }
@@ -3269,7 +3269,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-24 04:41:50",
+      "last_updated": "2026-12-24 13:08:32",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4962,12 +4962,12 @@
       "pending_ota_created": "",
       "ota_history": [
         {
-          "date": "2026-12-23T10:15:24.709086Z",
+          "date": "2026-12-24T10:16:19.396731Z",
           "version": "",
           "version_code": null
         },
         {
-          "date": "2026-12-22T10:14:30.024045Z",
+          "date": "2026-12-23T10:15:24.709086Z",
           "version": "",
           "version_code": null
         }
@@ -5190,6 +5190,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-24T12:15:21.634091Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-23T12:13:40.827745Z",
           "version": "",
           "version_code": null
@@ -5231,11 +5236,6 @@
         },
         {
           "date": "2026-12-15T11:58:35.501784Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-14T11:56:45.749736Z",
           "version": "",
           "version_code": null
         }
@@ -5334,6 +5334,11 @@
       "pending_ota_created": "",
       "ota_history": [
         {
+          "date": "2026-12-24T12:19:01.429148Z",
+          "version": "",
+          "version_code": null
+        },
+        {
           "date": "2026-12-23T12:17:16.327061Z",
           "version": "",
           "version_code": null
@@ -5375,11 +5380,6 @@
         },
         {
           "date": "2026-12-15T12:02:45.656259Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-14T12:00:14.973808Z",
           "version": "",
           "version_code": null
         }
