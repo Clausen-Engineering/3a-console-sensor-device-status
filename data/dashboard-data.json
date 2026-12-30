@@ -1,6 +1,6 @@
 {
   "default_section": "sensor-hub",
-  "last_updated": "2026-12-29 23:00:08",
+  "last_updated": "2026-12-30 04:44:44",
   "sections": [
     {
       "id": "sensor-hub",
@@ -10,7 +10,7 @@
       "latest_version": "v3.31.0",
       "latest_version_label": "v3.31.0",
       "last_commit_date": "2026-12-17 13:32:13",
-      "last_updated": "2026-12-29 23:00:08",
+      "last_updated": "2026-12-30 04:44:44",
       "tracks": [
         {
           "id": "sensor-hub",
@@ -2709,11 +2709,6 @@
               "date": "2026-12-29T10:20:58.307958Z",
               "version": "",
               "version_code": null
-            },
-            {
-              "date": "2026-12-28T10:20:03.274093Z",
-              "version": "",
-              "version_code": null
             }
           ],
           "sensor_summary": "1-Wire water system temperatures with virtual sensors",
@@ -3269,7 +3264,7 @@
       "latest_version": "",
       "latest_version_label": "Multiple tracks",
       "last_commit_date": "",
-      "last_updated": "2026-12-29 23:00:08",
+      "last_updated": "2026-12-30 04:44:44",
       "tracks": [
         {
           "id": "heat-controller",
@@ -4963,11 +4958,6 @@
       "ota_history": [
         {
           "date": "2026-12-29T10:20:58.307958Z",
-          "version": "",
-          "version_code": null
-        },
-        {
-          "date": "2026-12-28T10:20:03.274093Z",
           "version": "",
           "version_code": null
         }
